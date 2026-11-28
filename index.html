@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Modern Blog</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header>
+        <div class="logo">Ashley<span>.</span></div>
+        <nav>
+            <a onclick="showView('home')">Blog</a>
+            <a onclick="showView('about')">About Me</a>
+            <a onclick="showView('contact')">Contact</a>
+        </nav>
+        <button class="btn btn-primary" onclick="showView('signup')">
+        Sign Up
+      </button>
+    </header>
+
+    <main>
+        <div id="home" class="view-section">
+            <div class="section-padding">
+                <div class="hero">
+                    <div class="hero-main">
+                        <div class="hero-content">
+                            <span class="tag">Featured Post</span>
+                            <h2>Designing for the Future: Trends of 2026</h2>
+                            <p>
+                                Exploring how AI, glassmorphism, and tactile web design are shaping the internet.
+                            </p>
+                        </div>
+                    </div>
+                    <div class="hero-side">
+                        <div class="hero-side-card" style="
+                  background: linear-gradient(135deg, #fdfbfb 0%, #ebedee 100%);
+                ">
+                            <span class="blog-category">Technology</span>
+                            <h3>The Rise of Spatial Computing</h3>
+                            <p style="
+                    color: var(--text-muted);
+                    font-size: 0.9rem;
+                    margin-top: 0.5rem;
+                  ">
+                                How the web is moving beyond flat screens.
+                            </p>
+                        </div>
+                        <div class="hero-side-card" style="
+                  background: linear-gradient(135deg, #fff1eb 0%, #ace0f9 100%);
+                ">
+                            <span class="blog-category">Lifestyle</span>
+                            <h3>Minimalism in a Digital World</h3>
+                            <p style="
+                    color: var(--text-muted);
+                    font-size: 0.9rem;
+                    margin-top: 0.5rem;
+                  ">
+                                Finding focus amidst infinite scrolling.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Blog Grid -->
+                <h2 class="section-title gradient-text">Latest Articles</h2>
+                <div class="blog-grid">
+                    <!-- Card 1 -->
+                    <div class="blog-card">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1498050108023-c5249f4df085?q=80&w=2072&auto=format&fit=crop" alt="Coding" class="blog-img" />
+                        </div>
+                        <div class="blog-info">
+                            <span class="blog-category">Development</span>
+                            <h3>Mastering Modern CSS: Beyond Flexbox</h3>
+                            <div class="blog-meta">
+                                <span>Oct 24, 2026</span>
+                                <span>5 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 2 -->
+                    <div class="blog-card">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1522202176988-66273c2fd55f?q=80&w=2071&auto=format&fit=crop" alt="Workspace" class="blog-img" />
+                        </div>
+                        <div class="blog-info">
+                            <span class="blog-category">Productivity</span>
+                            <h3>Building a Distraction-Free Workspace</h3>
+                            <div class="blog-meta">
+                                <span>Oct 20, 2026</span>
+                                <span>8 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                    <!-- Card 3 -->
+                    <div class="blog-card">
+                        <div class="img-wrapper">
+                            <img src="https://images.unsplash.com/photo-1499951360447-b19be8fe80f5?q=80&w=2070&auto=format&fit=crop" alt="Coffee" class="blog-img" />
+                        </div>
+                        <div class="blog-info">
+                            <span class="blog-category">Design</span>
+                            <h3>The Psychology of Color in UI</h3>
+                            <div class="blog-meta">
+                                <span>Oct 15, 2026</span>
+                                <span>6 min read</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= ABOUT ME VIEW ================= -->
+        <div id="about" class="view-section hidden">
+            <div class="section-padding">
+                <div class="about-container">
+                    <img src="about-me.jpg" alt="Author" class="about-img" />
+                    <div class="about-text">
+                        <h2 class="gradient-text">Hey, I'm Ashley.</h2>
+                        <p>
+                            I'm a Designer, Developer, and Writer based in the digital realm. Since 2020, I've been exploring the intersection of human psychology and technology.
+                        </p>
+                        <p>
+                            My goal is to curate the best insights on web design, lifestyle, and future tech. I believe the internet should be a beautiful, inspiring, and calming place.
+                        </p>
+                        <p>
+                            When I'm not coding, you'll find me drinking excessive amounts of matcha or reading sci-fi novels.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= CONTACT VIEW ================= -->
+        <div id="contact" class="view-section hidden">
+            <div class="section-padding">
+                <div class="form-container">
+                    <h2 style="text-align: center; margin-bottom: 2rem">
+                        Get in Touch
+                    </h2>
+                    <form onsubmit="event.preventDefault(); alert('Message sent! (Demo)');">
+                        <div class="form-group">
+                            <label>Name</label>
+                            <input type="text" placeholder="Your name" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Email</label>
+                            <input type="email" placeholder="you@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Message</label>
+                            <textarea rows="5" placeholder="How can I help you?" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">
+                Send Message
+              </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+
+        <!-- ================= SIGN UP VIEW ================= -->
+        <div id="signup" class="view-section hidden">
+            <div class="section-padding">
+                <div class="form-container">
+                    <h2 style="text-align: center; margin-bottom: 2rem">
+                        Join the Newsletter
+                    </h2>
+                    <p style="
+                text-align: center;
+                color: var(--text-muted);
+                margin-bottom: 2rem;
+                font-size: 0.9rem;
+              ">
+                        Get the latest posts delivered straight to your inbox.
+                    </p>
+                    <form onsubmit="event.preventDefault(); alert('Account created! (Demo)');">
+                        <div class="form-group">
+                            <label>Full Name</label>
+                            <input type="text" placeholder="John Doe" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Email Address</label>
+                            <input type="email" placeholder="you@example.com" required />
+                        </div>
+                        <div class="form-group">
+                            <label>Password</label>
+                            <input type="password" placeholder="••••••••" required />
+                        </div>
+                        <button type="submit" class="btn btn-primary form-btn">
+                Create Account
+              </button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Blog-App. Designed for the future.</p>
+    </footer>
+
+    <script>
+        function showView(viewId) {
+            const sections = document.querySelectorAll(".view-section");
+            sections.forEach((section) => {
+                section.classList.add("hidden");
+            });
+
+            const activeSection = document.getElementById(viewId);
+            if (activeSection) {
+                activeSection.classList.remove("hidden");
+                window.scrollTo({
+                    top: 0,
+                    behavior: "smooth",
+                });
+            }
+        }
+    </script>
+</body>
+
+</html>
